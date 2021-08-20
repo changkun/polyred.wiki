@@ -18,24 +18,20 @@ The `polyred` package offers a customized rendering pipeline:
 with the following basic passes:
 
 ```go
-// PrimitivePass is a pass that executes Draw call concurrently on all
+// DrawPrimitives is a pass that executes Draw call concurrently on all
 // given triangle primitives, and draws all geometric and rendering
 // information on the given buffer. This primitive uses supplied shader
 // programs (i.e. currently supports vertex shader and fragment shader)
 //
 // See shader.Program for more information regarding shader programming.
-func (r *Renderer) PrimitivePass(
-	buf *Buffer,
-	prog shader.Program,
-	indexBuf []uint64,
-	vertBuf []primitive.Vertex,
-)
+func (r *Renderer) DrawPrimitives(buf *buffer.Buffer, idx []uint64, verts []*primitive.Vertex, p shader.VertexProgram)
 
-// ScreenPass is a concurrent executor of the given shader that travel
-// through all pixels. Each pixel executes the given shader exactly once.
+// DrawFragments is a concurrent executor of the given shader that travel
+// through all fragments. Each fragment executes the given shaders exactly once.
+//
 // One should not manipulate the given image buffer in the shader.
 // Instead, return the resulting color in the shader can avoid data race.
-func (r *Renderer) ScreenPass(buf *image.RGBA, shade shader.FragmentProgram)
+func (r *Renderer) DrawFragments(buf *buffer.Buffer, funcs ...shader.FragmentProgram)
 ```
 
 # Primitives
