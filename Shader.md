@@ -23,7 +23,6 @@ package render
 type Renderer struct {
     // contains unexported fields
 }
-```
 
 // DrawPrimitives is a pass that executes Draw call concurrently on all
 // given triangle primitives, and draws all geometric and rendering
