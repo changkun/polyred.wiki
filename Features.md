@@ -91,7 +91,3 @@ The following features are planed:
   + ambient occlusion
     + [x] screen-space ambient occlusion (SSAO)
     + [ ] horizon-based ambient occlusion (HBAO)
-
-## License
-
-Copyright &copy; 2021 [Changkun Ou](https://changkun.de). All rights reserved.
