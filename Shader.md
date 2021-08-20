@@ -18,6 +18,13 @@ The `polyred` package offers a customized rendering pipeline:
 with the following basic passes:
 
 ```go
+package render
+
+type Renderer struct {
+    // contains unexported fields
+}
+```
+
 // DrawPrimitives is a pass that executes Draw call concurrently on all
 // given triangle primitives, and draws all geometric and rendering
 // information on the given buffer. This primitive uses supplied shader
