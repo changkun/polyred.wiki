@@ -2,6 +2,7 @@ Welcome to the polyred wiki!
 
 ## DevLog
 
+- 2021/09/10: Get rid of glfw, get zero dependencies.
 - 2021/09/06: Get rid of most of the dependencies, only depends on glfw now.
 - 2021/08/xx: Many refactoring
 - 2021/06/29: Perspective-correct Interpolation
