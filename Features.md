@@ -2,8 +2,8 @@ The following features are planed:
 
 
 - IO
-  + [x] OBJ file loader (with mtl materials)
-  + [ ] MTL file loader
+  + [x] OBJ file loader
+  + [x] MTL file loader
   + [ ] OBJ file exporter
   + [x] Gamma correction
 - geometry
