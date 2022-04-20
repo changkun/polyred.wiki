@@ -9,9 +9,9 @@ The following features are planed:
 - geometry
   + [x] buffered mesh
   + [x] triangle soup
-  + [ ] triangle mesh
-  + [ ] quad mesh
-  + [ ] quad dominant mesh
+  + [x] triangle mesh
+  + [x] quad mesh
+  + [x] quad dominant mesh
   + [ ] half-edge mesh
   + [ ] built-in geometries
     * [x] plane
